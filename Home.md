@@ -4,7 +4,7 @@ This repository aims to implement a dataset generation approach based on a proba
 
 For example, the sentence "A cat wanted to sleep." would have the following semantic representation in COGS logical form:
 
-```bash
+```text
 cat(x_1) AND want.agent(x_2,x_1) AND want.xcomp(x_2, x_4) AND sleep.agent(x_4,x_1)
 ```
 
@@ -15,7 +15,7 @@ Based on the provided grammar and the derivations included in the prompt, we can
 
 The script `main.py` executes the main pipeline for a given set of parameters which are passed in as command line arguments. Run the main script with the `-h` flag for information on the possible arguments:
 
-```bash
+```text
 $ python3 main.py -h
 usage: main.py [-h] [-rt REC_DEPTH_TRAIN] [-rg REC_DEPTH_GEN] [-v] {batch,slog-rec_pp,slog-rec-cp,slog-rec_center_emb,Ellipsis} grammar_path n_prompts n_batches
 
