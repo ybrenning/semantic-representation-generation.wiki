@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 The `grammars` directory contains scripts used for preprocessing as well as the SCFGs themselves.
 
@@ -6,7 +6,7 @@ In general, the grammars are built upon and processed following SLOG's approach.
 
 The main difference to the SLOG grammars can be found in the combinations of rule sets, the non-terminal rules (i.e., the lexicon) and an extra preprocessing script that separates the *English* and *Semantics* grammars.
 
-## Preprocessing
+# Preprocessing
 
 The grammars are originally written as Jinja templates so that the rule enumeration and lexical rules can be rendered dynamically. This repo follows this approach exactly as it is detailed in SLOG's [`generation_scripts`](https://github.com/bingzhilee/SLOG/tree/main/generation_scripts) directory.
 
