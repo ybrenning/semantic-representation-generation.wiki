@@ -43,11 +43,13 @@ Throughout this project, we refer to this six-sentence style of generation as th
 
 The crucial differences are sentences three and five. Sentence three is essentially meant to mimic the inverse of sentence four, and sentence five adds an additional embedded clause to this. Importantly, this approach also maintains consistent *embedded* verbs.
 
-## SLOG-like
+### SLOG-like
 
 We refer to the second type of dataset this repository aims to generate as the SLOG-like approach. Essentially, the different generalization cases that can be found in SLOG such as recursive prepositional phrases should be reproducible with this approach.
 
 In this case, we treat the outputs as *batches of size two* (one being the training sentence, one being the generalization case), matching the original framework this project was based on.
+
+Currently, we allow for recursive prepositional phrases and recursive complementary phrases.
 
 ###
 
