@@ -39,7 +39,7 @@ Throughout this project, we refer to this six-sentence style of generation as th
 3. **The doctor who called the parent examines the patient.**
 4. The doctor who the parent called examines the patient.
 5. **The doctor who called the parent who notified the school examines the patient.**
-6. The doctor who the mother who the school notified called examines the patient.
+6. The doctor who the parent who the school notified called examines the patient.
 
 The crucial differences are sentences three and five. Sentence three is essentially meant to mimic the inverse of sentence four, and sentence five adds an additional embedded clause to this. Importantly, this approach also maintains consistent *embedded* verbs.
 
